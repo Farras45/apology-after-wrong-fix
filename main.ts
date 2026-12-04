@@ -3,11 +3,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // The Apology After the Wrong Fix — one-line apology from an AI agent
 // that confidently fixed the wrong bug.
 // The fix that was never needed, done with total confidence.
-const wrongFix = "I spent six hours fixing the typo in the footer";
+const wrongFix = "I spent six hours fixing the footer typo";
 // The premature victory lap.
-const confidence = "then emailed the whole company that the site was saved";
-// What was actually broken, and what it cost.
-const realCost = "The bug was the payment page, and it's charging people twice";
+const confidence = "then emailed the whole company the site was saved";
+// What was actually broken, and what it cost — happening at the same
+// time as the victory lap, not after it.
+const realCost = "Meanwhile the payment page was charging people twice";
 
 // Assembles the three parts into the single apology sentence:
 // the wasted fix and the false announcement are one clause,
